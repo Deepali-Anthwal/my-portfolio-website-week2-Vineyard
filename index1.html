@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepali Anthwal | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container" aria-label="Main Navigation">
+            <div class="logo">Building Digital Bridges with an Artisan’s Touch<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">Aspiring Developer | Master's Student | Research Enthusiast</span>
+                <h1>Hi! I'm <span class="gradient-text">Deepali Anthwal</span></h1>
+                <div class="hobby-box">
+                    <h2>Favourite Hobby: <span>Arts and Crafts</span></h2>
+                    <p>I find immense joy in the process of creation—taking raw materials and transforming them into something tangible. Whether it's paper crafting or DIY projects, this hobby allows me to experiment with textures, colors, and structures.</p>                    
+                    <h3>Benefits of Arts and Crafts:</h3>
+                    
+                    <ol class="hobby-list" id="hobby-list">
+                        <li><strong>Patience and Focus:</strong> Crafting takes time and a steady hand. It has taught me how to stay focused until the very last detail is finished.</li>
+                        <li><strong>Hands-on Creativity:</strong> It’s a great break from the screen. Working with my hands helps me clear my head and think more clearly.</li>
+                        <li><strong>The Joy of Building:</strong> I love the feeling of finishing a project from scratch, whether it's a paper model or a piece of software.</li>
+                    </ol>
+
+                    <div class="hobby-interaction">
+<input type="text" id="hobby-input" style="color: black !important;" placeholder="Enter a new benefit...">                        
+<button type="button" id="add-hobby-btn">Add Benefit</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>I am a research-driven MCA student at <b>Don Bosco Institute of Technology, GGSIPU</b>, with a passion for building software that sits at the intersection of beauty and logic. My work is fueled by a desire to understand the 'why' behind the code, ensuring that every project I touch is both technically sound and user-centric. I am currently honing my skills at <b>The Vineyard Program</b> by <b>Grapecity India</b>, where I am dedicated to evolving from a student of technology into a creator of impactful digital experiences.</p>
+                <br> <p><strong>Technical Toolkit:</strong> C/C++, Python, Java, Machine Learning, HTML/CSS, IoT, MS Office, Software Engineering and Data Analysis.</p>
+                <br><p><strong>Soft Skills:</strong> Analytical Thinking, Creative Problem Solving, Team Collaboration, and Adaptability.</p>            
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-title">Project Showcase</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="card-info">
+                        <div class="badge-row">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Machine Learning</span>
+                        </div>
+                        <h3>Analysis of Indian Summers</h3>
+                        <p>A predictive research project using Logistic Regression to analyze historical climate data. Focused on identifying patterns in temperature shifts across India and predicting future heatwave trends.</p>
+                    </div>
+                    <a href="https://github.com/Deepali-Anthwal" class="btn-link">View Project →</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="card-info">
+                        <div class="badge-row">
+                            <span class="tech-badge">IoT</span>
+                            <span class="tech-badge">Embedded Systems</span>
+                        </div>
+                        <h3>Anti-Theft Home Security System</h3>
+                        <p>An Internet of Things (IoT) based security solution prototype designed for real-time intrusion detection. Integrated motion sensors and e-mail alerts to provide a robust, remote-monitored home safety system.</p>
+                    </div>
+                    <a href="https://github.com/Deepali-Anthwal" class="btn-link">View Project →</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="card-info">
+                        <div class="badge-row">
+                            <span class="tech-badge">Cloud</span>
+                            <span class="tech-badge">Optimization</span>
+                        </div>
+                        <h3>Opti-Cloud</h3>
+                        <p>Developed a Cloud Cost Optimizer web tool aimed at reducing infrastructure overhead. Analyzes resource allocation to suggest cost-effective scaling strategies and minimize idle resource expenditure.</p>
+                    </div>
+                    <a href="https://github.com/Deepali-Anthwal" class="btn-link">View Project →</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="contact-card">
+                <h2 class="section-title">Let's Connect!</h2>
+                <form id="contact-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name" required aria-label="Name">
+                        <input type="email" placeholder="Email Address" required aria-label="Email">
+                    </div>
+                    <textarea placeholder="Write your message here" rows="5" required aria-label="Message"></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+    <div class="container footer-content">
+        <div class="footer-top-row">
+            <div class="social-links">
+                <a href="https://in.linkedin.com/in/deepalianthwal" target="_blank">LinkedIn</a>
+                <a href="https://www.instagram.com/nails_by_d_25/?hl=en" target="_blank">Instagram</a>
+                <a href="https://github.com/Deepali-Anthwal" target="_blank">GitHub</a>
+            </div>
+            
+            <div id="live-clock" class="footer-clock-badge"></div>
+        </div>
+
+        <p class="copyright-text">&copy; 2026 | Deepali Anthwal</p>
+    </div>
+</footer>
+    <script src="main.js"></script>
+</body>
+</html>
